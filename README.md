@@ -1,1 +1,5 @@
 # puml
+
+## License
+
+[MIT](LICENSE)
